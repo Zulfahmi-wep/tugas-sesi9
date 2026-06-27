@@ -1,0 +1,18 @@
+{
+    "name": "selenium-mocha-digital-skola",
+    "version": "1.0.0",
+    "description": "Tugas Web UI Automation SauceDemo Sesi 9",
+    "main": "index.js",
+    "scripts": {
+        "test-mochawesome": "mocha tests/sesi-9/test_sesi9.js --recursive --timeout 60000 --reporter mochawesome",
+        "test-simple-html": "mocha tests/sesi-9/test_sesi9.js --recursive --timeout 60000 --reporter mocha-simple-html-reporter --reporter-options output=report.html"
+    },
+    "dependencies": {
+        "selenium-webdriver": "^4.17.0"
+    },
+    "devDependencies": {
+        "mocha": "^10.4.0",
+        "mocha-simple-html-reporter": "^0.1.0",
+        "mochawesome": "^7.1.3"
+    }
+}
